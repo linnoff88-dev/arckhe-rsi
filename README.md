@@ -1,4 +1,4 @@
-﻿# RSI â€” a IA que melhora a IA
+ï»¿# RSI ê¢â¬â a IA que melhora a IA
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,26 +6,26 @@
 </div>
 
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
 [![RSI: a IA que melhora a IA](guia/assets/banner.jpg)](https://inematds.github.io/rsi/guia/)
 
-Pesquisa verificada sobre **autoaperfeiÃ§oamento recursivo (RSI)**, a partir das notÃ­cias de setembro de 2026 (DeepSeek DSec, Anthropic Opus 5.5 e "When AI builds itself", proposta de padrÃµes da OpenAI). Cobre o que Ã© real e o que foi exagerado, como big techs, empresas e governos vÃ£o usar, e como pessoas de negÃ³cio e de tecnologia se beneficiam diretamente com o **LOOP-R** (Executar â†’ Medir â†’ Criticar â†’ Propor â†’ Testar â†’ Validar â†’ Promover â†’ Repetir).
+Pesquisa verificada sobre **autoaperfeiêÂ§oamento recursivo (RSI)**, a partir das notêÂ­cias de setembro de 2026 (DeepSeek DSec, Anthropic Opus 5.5 e "When AI builds itself", proposta de padrêÂµes da OpenAI). Cobre o que êÂ© real e o que foi exagerado, como big techs, empresas e governos vêÂ£o usar, e como pessoas de negêÂ³cio e de tecnologia se beneficiam diretamente com o **LOOP-R** (Executar ê¢â â Medir ê¢â â Criticar ê¢â â Propor ê¢â â Testar ê¢â â Validar ê¢â â Promover ê¢â â Repetir).
 
-## ðŸ“– Guia de uso
+## ê°Å¸ââ Guia de uso
 
 Landing + guia completo: **https://inematds.github.io/rsi/guia/**
 
 ## Estrutura
 
-| Caminho | ConteÃºdo |
+| Caminho | ConteêÂºdo |
 |---|---|
-| `guia/index.html` Â· `guia/en/` Â· `guia/es/` | Landing + guia em portuguÃªs, inglÃªs e espanhol (self-contained, GitHub Pages) |
-| `docs/` | Materiais originais e os 3 relatÃ³rios de pesquisa com fontes (ver `docs/README.md`) |
+| `guia/index.html` êÂ· `guia/en/` êÂ· `guia/es/` | Landing + guia em portuguêÂªs, inglêÂªs e espanhol (self-contained, GitHub Pages) |
+| `docs/` | Materiais originais e os 3 relatêÂ³rios de pesquisa com fontes (ver `docs/README.md`) |
 | `capa/capa.png` | Capa oficial para o portal INEMA.CLUB |
 
 ---
-Projeto de pesquisa/educaÃ§Ã£o do [INEMA.CLUB](https://inema.club), com conteÃºdo aberto e gratuito.
+Projeto de pesquisa/educaêÂ§êÂ£o do [INEMA.CLUB](https://inema.club), com conteêÂºdo aberto e gratuito.
 
 ---
 
