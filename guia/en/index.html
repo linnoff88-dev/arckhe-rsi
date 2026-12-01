@@ -1,27 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RSI — the AI that improves AI</title>
 <meta name="description" content="Recursive self-improvement (RSI) explained with sources: what happened in September 2026, how big tech, companies and governments will use it, and how business and technology people benefit directly with LOOP-R.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-rsi/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-rsi/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-rsi/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ok:#4ade80; --mid:#facc15; --bad:#f87171;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ok:#4ade80; --mid:#6c67bd; --bad:#f87171;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --ok:#15803d; --mid:#a16207; --bad:#b91c1c;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --ok:#15803d; --mid:#6C67BD; --bad:#b91c1c;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -53,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1020px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .brand{font-size:.95rem} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -87,7 +88,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.84rem;line-height:1.6;color:#d6d6e0;white-space:pre}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:22px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.08rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -107,7 +108,7 @@
   .src{display:block;margin-top:.7em;font-size:.78rem}
   .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
   .tabs button{background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:.5em 1.1em;font-family:Sora;font-weight:600;cursor:pointer;font-size:.9rem}
-  .tabs button.on{background:var(--amb);color:#1a1206;border-color:var(--amb)}
+  .tabs button.on{background:var(--amb);color:#0a0a14;border-color:var(--amb)}
   .track{display:none} .track.on{display:block}
   .lvl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
   @media(max-width:820px){.lvl{grid-template-columns:1fr 1fr}}
@@ -149,7 +150,7 @@
     <a class="sec" href="#fontes">Sources</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/rsi" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-rsi" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -165,7 +166,7 @@
         <a class="btn ghost" href="#setembro">What happened</a>
       </div>
     </div>
-    <figure><img src="../assets/banner.jpg" alt="Banner: RSI, the AI that improves AI, with a spiral of agents and the audiences Big Tech, Companies, Government, Business, Technology and LOOP-R"></figure>
+    <figure><img src="../../capa/capa.png" alt="Banner: RSI, the AI that improves AI, with a spiral of agents and the audiences Big Tech, Companies, Government, Business, Technology and LOOP-R"></figure>
   </div>
 </header>
 
@@ -180,7 +181,7 @@
     <div class="card"><span class="badge b-bad">doesn't exist yet</span><h3>🚀 Strong RSI (autonomous)</h3><p>The system runs the whole cycle, from idea to training its successor, <strong>with no human bottleneck</strong>. OpenAI and Anthropic say this is not happening today and is not inevitable. What is missing is the ability to choose <em>which problems are worth solving</em>.</p></div>
   </div>
   <div class="quote">"A correct result does not mean a correct process." The better the agents get, the more <span class="amb">evaluation</span> becomes the bottleneck.<small>The central thesis of this page. DeepSeek's own paper (DSec, §6.4) says that checking only the final output "does not reliably establish" whether the agent solved the task as intended.</small></div>
-  <a class="card" href="https://linnoff88-dev.github.io/arckhe-/en/" target="_blank" rel="noopener" style="display:block;margin-top:22px"><h3>🚨 For background: Alerta IA 2028 ↗</h3><p>Course and explainer on the warning that AI could speed up its own research by 2028: the loop, the METR curve, MirrorCode, where measurement breaks down and the scenarios, separating what is solid from what is speculation.</p></a>
+  <a class="card" href="https://linnoff88-dev.github.io/arckhe-rsi/arckhe-/en/" target="_blank" rel="noopener" style="display:block;margin-top:22px"><h3>🚨 For background: Alerta IA 2028 ↗</h3><p>Course and explainer on the warning that AI could speed up its own research by 2028: the loop, the METR curve, MirrorCode, where measurement breaks down and the scenarios, separating what is solid from what is speculation.</p></a>
 </div></section>
 
 <!-- ============ SEPTEMBER 2026 ============ -->
@@ -250,9 +251,9 @@
 
   <div class="note"><strong>Human in the Loop → Human on the Loop.</strong> The human stops approving every action and starts managing the system: <strong>goal, limits, level of autonomy, metrics, budget, risks and what gets promoted</strong>. That is agent management. It's what OpenAI itself calls keeping "people involved in the self-improvement process", and it is likely to be worth more than knowing how to write prompts.</div>
   <div class="grid g3" style="margin-top:22px">
-    <a class="card" href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener"><h3>🔁 LOOP-R framework ↗</h3><p>The ready-to-use loop for Claude Code: 9 agents with separate roles, a record of every cycle, a cost ceiling and an undo button. No worse version gets in by the system's own decision.</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/arckhe-/curso/en/" target="_blank" rel="noopener"><h3>🎓 Course: your company that learns on its own ↗</h3><p>5 tracks and 21 lessons for owners and managers with no technical background to set up their first improvement loop.</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener"><h3>🧑‍✈️ Agent Sheet (7 principles) ↗</h3><p>Before the loop, the sheet: intent, metric, limits and autonomy level (N0–N4) for each agent, in 7 questions.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-rsi/guia/en/" target="_blank" rel="noopener"><h3>🔁 LOOP-R framework ↗</h3><p>The ready-to-use loop for Claude Code: 9 agents with separate roles, a record of every cycle, a cost ceiling and an undo button. No worse version gets in by the system's own decision.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-rsi/arckhe-/curso/en/" target="_blank" rel="noopener"><h3>🎓 Course: your company that learns on its own ↗</h3><p>5 tracks and 21 lessons for owners and managers with no technical background to set up their first improvement loop.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-rsi/guia/en/" target="_blank" rel="noopener"><h3>🧑‍✈️ Agent Sheet (7 principles) ↗</h3><p>Before the loop, the sheet: intent, metric, limits and autonomy level (N0–N4) for each agent, in 7 questions.</p></a>
   </div>
 </div></section>
 
@@ -349,8 +350,8 @@
   <h3 style="margin:38px 0 6px;font-size:1.25rem">Ready to run the loop?</h3>
   <p class="mut" style="margin:0 0 16px;font-size:.95rem">LOOP-R exists as a framework and as a course, both in Portuguese.</p>
   <div class="grid g2">
-    <a class="card" href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener"><h3>🔁 LOOP-R framework ↗</h3><p>The ready-to-use loop for Claude Code: 9 agents with separate roles, a record of every cycle, a cost ceiling and an undo button. No worse version gets in by the system's own decision.</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/arckhe-/curso/en/" target="_blank" rel="noopener"><h3>🎓 Course: your company that learns on its own ↗</h3><p>5 tracks and 21 lessons for owners and managers with no technical background to set up their first improvement loop.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-rsi/guia/en/" target="_blank" rel="noopener"><h3>🔁 LOOP-R framework ↗</h3><p>The ready-to-use loop for Claude Code: 9 agents with separate roles, a record of every cycle, a cost ceiling and an undo button. No worse version gets in by the system's own decision.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-rsi/arckhe-/curso/en/" target="_blank" rel="noopener"><h3>🎓 Course: your company that learns on its own ↗</h3><p>5 tracks and 21 lessons for owners and managers with no technical background to set up their first improvement loop.</p></a>
   </div>
 </div></section>
 
@@ -445,7 +446,7 @@
   <div class="wrap">
     <div class="pill">Verified research</div><div class="pill">LOOP-R</div><div class="pill">Agent Management</div><div class="pill">Cultivated AI</div>
     <p style="margin-top:18px">RSI · the AI that improves AI · September 2026 ·
-      <a href="https://github.com/linnoff88-dev/rsi">linnoff88-dev/rsi</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-rsi">linnoff88-dev/rsi</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

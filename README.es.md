@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![RSI: la IA que mejora la IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![RSI: la IA que mejora la IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rsi/guia/es/)
 
 Investigación verificada sobre la **automejora recursiva (RSI)**, a partir de las noticias de septiembre de 2026 (DeepSeek DSec, Opus 5.5 y "When AI builds itself" de Anthropic, la propuesta de estándares de OpenAI). Explica qué es real y qué se exageró, cómo las big tech, las empresas y los gobiernos la van a usar, y cómo las personas de negocio y de tecnología se benefician directamente con el **LOOP-R** (Ejecutar → Medir → Criticar → Proponer → Probar → Validar → Promover → Repetir).
 
 ## 📖 Guía
 
-Landing + guía completa: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Landing + guía completa: **https://linnoff88-dev.github.io/arckhe-rsi/guia/es/**
 
 🎬 Video: https://www.youtube.com/shorts/u027vyREALY
 
