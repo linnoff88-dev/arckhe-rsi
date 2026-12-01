@@ -1,8 +1,8 @@
 ï»¿# RSI ê¢â¬â a IA que melhora a IA
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -30,6 +30,6 @@ Projeto de pesquisa/educaêÂ§êÂ£o do [ARCKHÉ AI](https://ARCKHÉ AI), 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
