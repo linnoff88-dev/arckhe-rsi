@@ -21,4 +21,4 @@ Landing + guía completa: **https://linnoff88-dev.github.io/arckhe-rsi/guia/es/*
 | `capa/capa.png` | Portada oficial para el portal ARCKHÉ AI |
 
 ---
-Proyecto de investigación/educación de [ARCKHÉ AI](https://ARCKHÉ AI). Contenido abierto y gratuito.
+Proyecto de investigación/educación de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Contenido abierto y gratuito.
