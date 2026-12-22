@@ -20,3 +20,11 @@ Landing + guia completo: **https://linnoff88-dev.github.io/arckhe-rsi/guia/**
 
 ---
 Projeto de pesquisa/educação do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rsi/guia/), com conteúdo aberto e gratuito.
+
+## Na mesma família (N6)
+
+Outros projetos do núcleo **N6** — Agentes / Agentic OS (Jarvis, INTELECTO, OpenPCBot, segundo cérebro):
+
+- [loop-r-eng-execucao-longa](https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa/)
+- [agentes-do-zero](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [trabalho-chato-agente](https://linnoff88-dev.github.io/arckhe-trabalho-chato-agente/)
